@@ -19,13 +19,13 @@ const { lang = 'en' } = Astro.props;
 			<p class="description"><Bi en={profile.description} id={profile.descriptionId} lang={lang} /></p>
 				<div class="hero-actions">
 					<a href="#project" class="porto-btn primary-btn"><Bi en="View Projects" id="Lihat Proyek" lang={lang} /></a>
-					<a href="/cv.pdf" download="IT - LANA JAUAHAR.pdf" class="porto-btn secondary-btn"><Bi en="Download CV" id="Unduh CV" lang={lang} /></a>
+					<a href={`${import.meta.env.BASE_URL}cv.pdf`} download="IT - LANA JAUAHAR.pdf" class="porto-btn secondary-btn"><Bi en="Download CV" id="Unduh CV" lang={lang} /></a>
 					<a href="https://github.com/lana-jo" target="_blank" rel="noopener" class="porto-btn secondary-btn">GitHub</a>
 				</div>
 				<div class="social-buttons">
 					{heroSocials.map((social) => (
 						<a href={social.href} target="_blank" rel="noopener" class="social-icon-btn" title={social.label} aria-label={social.label}>
-							<img src={social.icon} alt={social.label} loading="lazy" />
+							<img src={`${import.meta.env.BASE_URL}${social.icon}`} alt={social.label} loading="lazy" />
 						</a>
 					))}
 				</div>

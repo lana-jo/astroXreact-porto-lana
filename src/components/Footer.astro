@@ -16,7 +16,7 @@ const year = new Date().getFullYear();
 		<div class="contact-buttons">
 			{contactSocials.map((social) => (
 				<a href={social.href} target="_blank" rel="noopener" class="contact-icon-btn" aria-label={social.label} title={social.label}>
-					<img src={social.icon} alt="" aria-hidden="true" />
+					<img src={`${import.meta.env.BASE_URL}${social.icon}`} alt="" aria-hidden="true" />
 				</a>
 			))}
 		</div>

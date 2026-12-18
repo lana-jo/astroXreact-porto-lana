@@ -199,7 +199,7 @@ export default function Navbar({ lang: initialLang = 'en' }: NavbarProps) {
 	const handleLangChange = (newLang: Lang) => {
 		// Language is determined by URL: / for English, /id/ for Indonesian
 		if (newLang !== lang) {
-			window.location.href = newLang === 'id' ? '/id/' : '/';
+			window.location.href = newLang === 'id' ? `${import.meta.env.BASE_URL}id/` : import.meta.env.BASE_URL;
 		}
 		setShowLangMenu(false);
 	};
