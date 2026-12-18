@@ -94,7 +94,7 @@ export default function Navbar({ lang: initialLang = 'en' }: NavbarProps) {
 		};
 
 		const handleResize = () => {
-			if (window.innerWidth >= 768) setIsOpen(false);
+			if (window.innerWidth >= 1280) setIsOpen(false);
 		};
 
 		const handleKeydown = (e: KeyboardEvent) => {
