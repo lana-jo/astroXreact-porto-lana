@@ -1747,22 +1747,25 @@ body.splash-active {
 	.navbar__links {
 		display: flex;
 		margin-left: auto;
+		order: 3;
 	}
 
 	.lang-select-container {
 		margin-left: 0;
+		order: 4;
 	}
 
-	.navbar__hamburger {
-		display: none;
+	.theme-select-container {
+		margin-right: 0;
+		order: 5;
 	}
 
 	.navbar__mobile {
 		display: none;
 	}
 
-	.theme-select-container {
-		margin-right: 0.75rem;
+	.navbar__hamburger {
+		display: none;
 	}
 }
 
