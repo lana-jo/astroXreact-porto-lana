@@ -5,6 +5,9 @@ Format per entri: tanggal, kategori (Added/Changed/Fixed/Removed/Security/Deprec
 
 ## 2026-12-18
 
+### Changed
+- Tata letak navbar desktop: tombol bahasa dan tema sekarang menempel di kiri setelah logo, dan daftar menu yang terdorong ke tepi kanan layar. Sebelumnya tombol-tombol itu melayang di tengah layar pada lebar 1280px ke atas. Di bawah 1280px tombol tetap di kanan bersama hamburger seperti sebelumnya. Referensi: `src/styles/global.css`.
+
 ### Fixed
 - Navbar kini selalu menempel di sisi kanan pada semua ukuran layar. Sebelumnya di layar sangat lebar konten navbar dibatasi 1600px dan berada di tengah, lalu pada lebar 1025-1279px menu desktop meluber keluar layar. Container navbar dibuat selebar layar, menu desktop baru tampil mulai 1280px dengan jarak lebih rapat, dan di bawah itu tombol menu (hamburger) tetap di kanan. Referensi: `src/styles/global.css`, `src/components/Navbar.tsx`.
 - GitHub Pages sekarang dibangun dengan Astro lewat GitHub Actions, bukan dengan Jekyll bawaan GitHub yang gagal membaca file `.astro` sehingga deployment selalu merah. Ditambah workflow deploy Pages dan base path khusus GitHub Pages; domain utama tetap dibangun tanpa base path seperti sebelumnya. Referensi: `.github/workflows/pages.yml`, `astro.config.mjs`.

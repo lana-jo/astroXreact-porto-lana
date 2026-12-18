@@ -1746,6 +1746,11 @@ body.splash-active {
 @media (min-width: 1280px) {
 	.navbar__links {
 		display: flex;
+		margin-left: auto;
+	}
+
+	.lang-select-container {
+		margin-left: 0;
 	}
 
 	.navbar__hamburger {
