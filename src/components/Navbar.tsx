@@ -212,57 +212,59 @@ export default function Navbar({ lang: initialLang = 'en' }: NavbarProps) {
 					Lana Jauhar
 				</a>
 
-				<div className="lang-select-container" ref={langMenuRef}>
-					<button
-						className="lang-toggle-btn"
-						onClick={() => setShowLangMenu((open) => !open)}
-						aria-label="Select language"
-						aria-expanded={showLangMenu}
-					>
-						<span>{lang === 'id' ? 'ID' : 'EN'}</span>
-					</button>
+				<div className="navbar__right">
+					<div className="lang-select-container" ref={langMenuRef}>
+						<button
+							className="lang-toggle-btn"
+							onClick={() => setShowLangMenu((open) => !open)}
+							aria-label="Select language"
+							aria-expanded={showLangMenu}
+						>
+							<span>{lang === 'id' ? 'ID' : 'EN'}</span>
+						</button>
 
-					{showLangMenu && (
-						<div className="theme-dropdown-menu" role="menu" aria-label="Language options">
-							{LANG_OPTIONS.map((opt) => (
-								<button
-									key={opt.id}
-									className={`theme-dropdown-option ${lang === opt.id ? 'active' : ''}`}
-									onClick={() => handleLangChange(opt.id)}
-									role="menuitem"
-								>
-									<span>{opt.label}</span>
-								</button>
-							))}
-						</div>
-					)}
-				</div>
+						{showLangMenu && (
+							<div className="theme-dropdown-menu" role="menu" aria-label="Language options">
+								{LANG_OPTIONS.map((opt) => (
+									<button
+										key={opt.id}
+										className={`theme-dropdown-option ${lang === opt.id ? 'active' : ''}`}
+										onClick={() => handleLangChange(opt.id)}
+										role="menuitem"
+									>
+										<span>{opt.label}</span>
+									</button>
+								))}
+							</div>
+						)}
+					</div>
 
-				<div className="theme-select-container" ref={themeMenuRef}>
-					<button
-						className="theme-toggle-btn"
-						onClick={() => setShowThemeMenu((open) => !open)}
-						aria-label="Select theme"
-						aria-expanded={showThemeMenu}
-					>
-						<span>{THEME_ICONS[theme]}</span>
-					</button>
+					<div className="theme-select-container" ref={themeMenuRef}>
+						<button
+							className="theme-toggle-btn"
+							onClick={() => setShowThemeMenu((open) => !open)}
+							aria-label="Select theme"
+							aria-expanded={showThemeMenu}
+						>
+							<span>{THEME_ICONS[theme]}</span>
+						</button>
 
-					{showThemeMenu && (
-						<div className="theme-dropdown-menu" role="menu" aria-label="Theme options">
-							{themeOptions.map((opt) => (
-								<button
-									key={opt.id}
-									className={`theme-dropdown-option ${theme === opt.id ? 'active' : ''}`}
-									onClick={() => handleThemeChange(opt.id)}
-									role="menuitem"
-								>
-									<span>{THEME_ICONS[opt.id]}</span>
-									{opt.label}
-								</button>
-							))}
-						</div>
-					)}
+						{showThemeMenu && (
+							<div className="theme-dropdown-menu" role="menu" aria-label="Theme options">
+								{themeOptions.map((opt) => (
+									<button
+										key={opt.id}
+										className={`theme-dropdown-option ${theme === opt.id ? 'active' : ''}`}
+										onClick={() => handleThemeChange(opt.id)}
+										role="menuitem"
+									>
+										<span>{THEME_ICONS[opt.id]}</span>
+										{opt.label}
+									</button>
+								))}
+							</div>
+						)}
+					</div>
 				</div>
 
 				<ul className="navbar__links">

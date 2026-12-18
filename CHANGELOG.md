@@ -6,7 +6,7 @@ Format per entri: tanggal, kategori (Added/Changed/Fixed/Removed/Security/Deprec
 ## 2026-12-18
 
 ### Changed
-- Tata letak navbar desktop: tombol bahasa dan tema dipindah ke grup kanan, tepat setelah daftar menu (menu, lalu tombol bahasa, lalu tombol tema) di tepi kanan layar pada lebar 1280px ke atas, agar daftar menu tidak terlihat menggantung di tengah. Di bawah 1280px tombol tetap di kanan bersama hamburger seperti sebelumnya. Referensi: `src/styles/global.css`.
+- Tata letak navbar desktop: daftar menu navigasi (`navbar_links`) kini diposisikan tepat di tengah layar, dengan logo di sisi kiri dan tombol bahasa/tema dikelompokkan di sisi kanan. Sebelumnya daftar menu ikut menempel di kanan atau kiri. Di bawah 1280px tata letak mobile/tablet tetap responsif. Referensi: `src/components/Navbar.tsx`, `src/styles/global.css`.
 
 ### Fixed
 - Navbar kini selalu menempel di sisi kanan pada semua ukuran layar. Sebelumnya di layar sangat lebar konten navbar dibatasi 1600px dan berada di tengah, lalu pada lebar 1025-1279px menu desktop meluber keluar layar. Container navbar dibuat selebar layar, menu desktop baru tampil mulai 1280px dengan jarak lebih rapat, dan di bawah itu tombol menu (hamburger) tetap di kanan. Referensi: `src/styles/global.css`, `src/components/Navbar.tsx`.
