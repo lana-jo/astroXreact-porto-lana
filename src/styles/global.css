@@ -1785,6 +1785,13 @@ body.splash-active {
 	}
 }
 
+@media (min-width: 1440px) {
+	.navbar__inner {
+		max-width: 1600px;
+		margin: 0 auto;
+	}
+}
+
 @media (max-width: 900px) {
 	.hero-container {
 		grid-template-columns: 1fr;

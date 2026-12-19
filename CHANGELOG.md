@@ -7,6 +7,7 @@ Format per entri: tanggal, kategori (Added/Changed/Fixed/Removed/Security/Deprec
 
 ### Fixed
 - Perbaikan perilaku navbar: menghilangkan jeda timer 300ms yang membuat navbar berkedip saat digulir, diganti dengan deteksi arah gulir alami (sembunyikan navbar saat menggulir ke bawah, tampilkan saat menggulir ke atas). Menambahkan kunci gulir halaman (`body overflow: hidden`) dan penutupan otomatis saat klik di luar menu mobile. Referensi: `src/components/Navbar.tsx`.
+- Optimasi tampilan layar lebar (1440px ke atas / ultra-wide): membatasi kontainer inner navbar dengan `max-width: 1600px` dan `margin: 0 auto`, menyamakannya dengan container utama portfolio agar selaras secara visual di monitor besar. Referensi: `src/styles/global.css`.
 
 ## 2026-12-18
 
