@@ -1,5 +1,6 @@
 import iMini from '../assets/porto/iMini.png';
 import inv from '../assets/porto/invApp.png';
+import woxiangxuezhongwen from '../assets/porto/woxiangxuezhongwen.png';
 import contactApi from '../assets/porto/beCA.png';
 import BookShelf from '../assets/porto/beBS.png';
 import dataDiri from '../assets/porto/mockup-web-data-diri.jpg';
@@ -18,7 +19,7 @@ export const projects: Project[] = [
 		stack: 'Kotlin, Jetpack Compose, Material Design 3, Room Database, Supabase, MVVM',
 		github: 'https://github.com/lana-jo/woxiangxuezhongwen',
 		apk: 'https://rsvsqxjzakbfaqajtiid.supabase.co/storage/v1/object/public/releases/woxiangxuezhongwen.apk',
-		img: inv
+		img: woxiangxuezhongwen
 	},
 	{
 		title: 'NuxtJS SAAS POS',
