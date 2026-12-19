@@ -1755,6 +1755,7 @@ body.splash-active {
 		display: flex;
 		justify-content: space-between;
 		align-items: center;
+		position: relative;
 		gap: 1.5rem;
 		max-width: 1600px;
 		margin: 0 auto;
@@ -1766,12 +1767,15 @@ body.splash-active {
 	}
 
 	.navbar__links {
+		position: absolute;
+		left: 50%;
+		transform: translateX(-50%);
 		display: flex;
 		align-items: center;
 		gap: 0.35rem;
 		margin: 0;
 		padding: 0;
-		flex-wrap: nowrap;
+		white-space: nowrap;
 	}
 
 	.navbar__right {
@@ -1779,7 +1783,7 @@ body.splash-active {
 		align-items: center;
 		gap: 0.75rem;
 		flex-shrink: 0;
-		margin-left: 0;
+		margin-left: auto;
 	}
 
 	.navbar__mobile {
