@@ -67,6 +67,17 @@ export default function Navbar({ lang: initialLang = 'en' }: NavbarProps) {
 	const progressRef = useRef<HTMLDivElement>(null);
 
 	useEffect(() => {
+		if (isOpen) {
+			document.body.style.overflow = 'hidden';
+		} else {
+			document.body.style.overflow = '';
+		}
+		return () => {
+			document.body.style.overflow = '';
+		};
+	}, [isOpen]);
+
+	useEffect(() => {
 		const applyTheme = (target: Theme) => {
 			document.documentElement.setAttribute('data-theme', resolveTheme(target));
 		};
@@ -85,16 +96,26 @@ export default function Navbar({ lang: initialLang = 'en' }: NavbarProps) {
 		};
 
 		const handleClickOutside = (event: MouseEvent) => {
-			if (themeMenuRef.current && !themeMenuRef.current.contains(event.target as Node)) {
+			const navbarEl = document.querySelector('.navbar');
+			if (navbarEl && !navbarEl.contains(event.target as Node)) {
 				setShowThemeMenu(false);
-			}
-			if (langMenuRef.current && !langMenuRef.current.contains(event.target as Node)) {
 				setShowLangMenu(false);
+				setIsOpen(false);
+			} else {
+				if (themeMenuRef.current && !themeMenuRef.current.contains(event.target as Node)) {
+					setShowThemeMenu(false);
+				}
+				if (langMenuRef.current && !langMenuRef.current.contains(event.target as Node)) {
+					setShowLangMenu(false);
+				}
 			}
 		};
 
 		const handleResize = () => {
-			if (window.innerWidth >= 1280) setIsOpen(false);
+			if (window.innerWidth >= 1280) {
+				setIsOpen(false);
+				document.body.style.overflow = '';
+			}
 		};
 
 		const handleKeydown = (e: KeyboardEvent) => {
@@ -102,6 +123,7 @@ export default function Navbar({ lang: initialLang = 'en' }: NavbarProps) {
 				setShowThemeMenu(false);
 				setShowLangMenu(false);
 				setIsOpen(false);
+				document.body.style.overflow = '';
 			}
 		};
 
@@ -115,11 +137,12 @@ export default function Navbar({ lang: initialLang = 'en' }: NavbarProps) {
 			document.removeEventListener('mousedown', handleClickOutside);
 			document.removeEventListener('keydown', handleKeydown);
 			window.removeEventListener('resize', handleResize);
+			document.body.style.overflow = '';
 		};
 	}, []);
 
 	useEffect(() => {
-		let idleTimer: ReturnType<typeof setTimeout> | undefined;
+		let lastScrollY = window.scrollY;
 		// Keep the navbar visible on scroll for users who prefer reduced motion
 		const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
@@ -132,20 +155,21 @@ export default function Navbar({ lang: initialLang = 'en' }: NavbarProps) {
 				return;
 			}
 
-			if (idleTimer) clearTimeout(idleTimer);
-
 			if (currentScrollY > 100 && !reducedMotion.matches) {
-				setHidden(true);
-				idleTimer = setTimeout(() => setHidden(false), 300);
+				if (currentScrollY > lastScrollY) {
+					setHidden(true); // scrolling down
+				} else {
+					setHidden(false); // scrolling up
+				}
 			} else {
 				setHidden(false);
 			}
+			lastScrollY = currentScrollY;
 		};
 
 		window.addEventListener('scroll', handleScroll, { passive: true });
 		return () => {
 			window.removeEventListener('scroll', handleScroll);
-			if (idleTimer) clearTimeout(idleTimer);
 		};
 	}, [isOpen]);
 
