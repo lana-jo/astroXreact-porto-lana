@@ -1,0 +1,6 @@
+allowBuilds:
+  esbuild: set this to true or false
+  sharp: set this to true or false
+minimumReleaseAgeExclude:
+  - '@volar/language-service@2.4.34'
+  - '@volar/typescript@2.4.34'
