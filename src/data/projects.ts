@@ -19,6 +19,7 @@ export const projects: Project[] = [
 		stack: 'Kotlin, Jetpack Compose, Material Design 3, Room Database, Supabase, MVVM',
 		github: 'https://github.com/lana-jo/woxiangxuezhongwen',
 		apk: 'https://rsvsqxjzakbfaqajtiid.supabase.co/storage/v1/object/public/releases/woxiangxuezhongwen.apk',
+		live: '/woxiangxuezhongwen',
 		img: woxiangxuezhongwen
 	},
 	{

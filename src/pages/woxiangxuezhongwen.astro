@@ -1,0 +1,14 @@
+---
+import Layout from '../layouts/Layout.astro';
+import MandarinSimulator from '../components/MandarinSimulator';
+---
+
+<Layout
+  title="Mandarin Learning App Simulator (我想学会中文)"
+  description="Interactive simulator for Wǒ Xiǎng Xué Zhōngwén — offline Mandarin learning mobile app (HSK 1-9) with 15 Material Design 3 screens."
+  lang="en"
+>
+  <main class="min-h-screen bg-zinc-950 py-12">
+    <MandarinSimulator client:load />
+  </main>
+</Layout>

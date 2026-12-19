@@ -6,6 +6,7 @@ Format per entri: tanggal, kategori (Added/Changed/Fixed/Removed/Security/Deprec
 ## 2026-12-19
 
 ### Added
+- Menambahkan simulator interaktif web aplikasi `Mandarin Learning App (我想学会中文)` di rute `/woxiangxuezhongwen` dan `/id/woxiangxuezhongwen` yang mengimplementasikan seluruh 15 layar antarmuka Material Design 3 sesuai mockup: Onboarding, Home, Vocabulary, Word Detail, Flashcards, Flashcards Answer, Writing, Writing Practice, Reading, Reading Sentences, Speaking, Progress, Reset Dialog, Settings, dan Licenses. Pengguna portofolio dapat mencoba langsung demo aplikasinya di browser. Referensi: `src/components/MandarinSimulator.tsx`, `src/data/mandarinMockData.ts`, `src/pages/woxiangxuezhongwen.astro`, `src/pages/id/woxiangxuezhongwen.astro`, `src/data/projects.ts`.
 - Menambahkan aset tangkapan layar/mockup 15 layar antarmuka `woxiangxuezhongwen.png` untuk proyek aplikasi mobile `Mandarin Learning App (我想学会中文)` di portofolio. Referensi: `src/data/projects.ts`, `src/assets/porto/woxiangxuezhongwen.png`.
 - Menambahkan proyek aplikasi mobile `Mandarin Learning App (我想学会中文)` ke portofolio. Aplikasi offline berbasis Android (Kotlin, Jetpack Compose, Material Design 3) dengan kosakata HSK 1-9, kartu kata, latihan menulis karakter, membaca kalimat, berbicara, dan 15 layar antarmuka. Menyediakan tautan repositori GitHub dan unduhan langsung APK (`https://rsvsqxjzakbfaqajtiid.supabase.co/storage/v1/object/public/releases/woxiangxuezhongwen.apk`). Referensi: `src/data/projects.ts`, `src/components/Projects.astro`, `src/data/types.ts`.
 
