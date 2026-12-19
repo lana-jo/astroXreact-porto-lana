@@ -5,6 +5,9 @@ Format per entri: tanggal, kategori (Added/Changed/Fixed/Removed/Security/Deprec
 
 ## 2026-12-19
 
+### Added
+- Menambahkan proyek aplikasi mobile `Mandarin Learning App (我想学会中文)` ke portofolio. Aplikasi offline berbasis Android (Kotlin, Jetpack Compose, Material Design 3) dengan kosakata HSK 1-6, kartu kata, latihan menulis karakter, membaca kalimat, berbicara, dan 15 layar antarmuka. Menyediakan tautan repositori GitHub dan unduhan langsung APK (`https://rsvsqxjzakbfaqajtiid.supabase.co/storage/v1/object/public/releases/woxiangxuezhongwen.apk`). Referensi: `src/data/projects.ts`, `src/components/Projects.astro`, `src/data/types.ts`.
+
 ### Fixed
 - Memperbaiki urutan render elemen DOM pada navbar desktop (1440px ke atas) sehingga tombol pemilihan bahasa (EN/ID) dan tema (terang/gelap/sistem) berpindah ke **sebelah kanan**, sementara daftar tautan navigasi (`navbar_links`) tetap berada di **tengah** dan logo di sebelah kiri sesuai ekspektasi tata letak responsif. Referensi: `src/components/Navbar.tsx`.
 - Perbaikan perilaku navbar: menghilangkan jeda timer 300ms yang membuat navbar berkedip saat digulir, diganti dengan deteksi arah gulir alami (sembunyikan navbar saat menggulir ke bawah, tampilkan saat menggulir ke atas). Menambahkan kunci gulir halaman (`body overflow: hidden`) dan penutupan otomatis saat klik di luar menu mobile. Referensi: `src/components/Navbar.tsx`.

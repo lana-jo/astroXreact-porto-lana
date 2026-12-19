@@ -27,6 +27,7 @@ export interface Project {
 	img: ImageMetadata;
 	github?: string;
 	live?: string;
+	apk?: string;
 }
 
 export interface Certificate {
