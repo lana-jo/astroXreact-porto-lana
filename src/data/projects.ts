@@ -8,6 +8,9 @@ import perpus from '../assets/porto/mockup-perpusPHP.jpg';
 import pw from '../assets/porto/la-pos-web.png';
 import fNoteApp from '../assets/porto/mockup-flutter-NoteApp.jpg';
 import saasPos from '../assets/porto/saas-pos.png';
+import smartWaste from '../assets/porto/smartwaste.png';
+import lpk from '../assets/porto/lpkjos.png';
+import TaskKu from '../assets/porto/taskku.png';
 import type { Project } from './types';
 
 export const projects: Project[] = [
@@ -22,11 +25,40 @@ export const projects: Project[] = [
 		img: woxiangxuezhongwen
 	},
 	{
+		title: 'Smart Waste Management',
+		titleId: 'Smart Waste Management',
+		detail: 'AI-powered waste reporting and classification system: users upload waste photos from mobile or web, a Keras model classifies them (organic, plastic, paper), and admins follow up via a dashboard.',
+		detailId: 'Sistem pelaporan dan klasifikasi sampah berbasis AI: user kirim foto sampah dari mobile atau web, model Keras mengelompokkannya (organik, plastik, kertas), admin menindaklanjuti lewat dashboard.',
+		stack: 'Next.js 16, React 19, FastAPI, TensorFlow/Keras, PostgreSQL, React Native (Expo)',
+		github: 'https://github.com/lana-jo/smart-waste-management',
+		live: 'https://smart-waste.latech.web.id',
+		img: smartWaste
+	},
+	{
+		title: 'LPK Portal',
+		titleId: 'Portal LPK',
+		detail: 'Multi-tenant portal for a vocational training center (LPK): tenant subdomains, member management, payments, attendance monitoring, and MFA-protected auth.',
+		detailId: 'Portal multi-tenant untuk Lembaga Pelatihan Kerja: sub-domain per tenant, manajemen member, pembayaran, monitoring absensi, dan autentikasi ber-MFA.',
+		stack: 'Go, pgx, PostgreSQL, Flutter',
+		github: 'https://github.com/lana-jo/lpk',
+		live: 'https://lpkjos.my.id',
+		img: lpk
+	},
+	{
+		title: 'TaskKu',
+		titleId: 'TaskKu',
+		detail: 'Cross-platform task management app (Android, iOS, desktop) with a clean Compose UI, built with Kotlin Multiplatform.',
+		detailId: 'Aplikasi manajemen tugas lintas platform (Android, iOS, desktop) dengan UI Compose yang bersih, dibangun dengan Kotlin Multiplatform.',
+		stack: 'Kotlin Multiplatform, Jetpack Compose',
+		github: 'https://github.com/lana-jo/TaskKu',
+		img: TaskKu
+	},
+	{
 		title: 'NuxtJS SAAS POS',
 		titleId: 'SAAS POS NuxtJS',
 		detail: 'Full-stack SAAS Point of Sale platform with multi-tenant architecture, real-time analytics, inventory management, and role-based access control.',
 		detailId: 'Platform SAAS Point of Sale full-stack dengan arsitektur multi-tenant, analitik real-time, manajemen inventaris, dan kontrol akses berbasis peran.',
-			stack: 'Nuxt 3, Vue 3, TypeScript, Tailwind CSS, Pinia, PostgreSQL',
+		stack: 'Nuxt 3, Vue 3, TypeScript, Tailwind CSS, Pinia, PostgreSQL',
 		github: 'https://github.com/lana-jo',
 		live: 'https://demo-sejahtera-pos.latech.web.id/',
 		img: saasPos
@@ -46,7 +78,7 @@ export const projects: Project[] = [
 		detail: 'Modern Point of Sale application featuring real-time transaction tracking and inventory management.',
 		detailId:
 			'Aplikasi Point of Sale modern dengan pelacakan transaksi real-time dan manajemen inventaris.',
-			stack: 'Next.js, Tailwind CSS, PostgreSQL, TypeScript, Cloudflare Tunnel',
+		stack: 'Next.js, Tailwind CSS, PostgreSQL, TypeScript, Cloudflare Tunnel',
 		img: pw
 	},
 	{

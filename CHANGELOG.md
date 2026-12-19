@@ -5,7 +5,8 @@ Format per entri: tanggal, kategori (Added/Changed/Fixed/Removed/Security/Deprec
 
 ## 2026-12-19
 
-### Changed
+### Added
+- Menyalin gambar, detail, stack, dan tautan (GitHub & Live URL) untuk proyek **Smart Waste Management**, **LPK Portal**, dan **TaskKu** dari direktori sumber `lanajauhar`. Referensi: `src/data/projects.ts`, `src/assets/porto/smartwaste.png`, `src/assets/porto/lpkjos.png`, `src/assets/porto/taskku.png`.
 - Memperbarui aset gambar tangkapan layar/mockup `woxiangxuezhongwen.png` untuk proyek portofolio **Mandarin Learning App (我想学会中文)** dengan mockup visual 15 layar antarmuka terbaru (Android 14, Material Design 3, Offline) sesuai [Image 1]. Referensi: `src/assets/porto/woxiangxuezhongwen.png`, `src/data/projects.ts`.
 
 ### Added
