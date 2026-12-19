@@ -6,6 +6,7 @@ Format per entri: tanggal, kategori (Added/Changed/Fixed/Removed/Security/Deprec
 ## 2026-12-19
 
 ### Fixed
+- Memperbaiki urutan render elemen DOM pada navbar desktop (1440px ke atas) sehingga tombol pemilihan bahasa (EN/ID) dan tema (terang/gelap/sistem) berpindah ke **sebelah kanan**, sementara daftar tautan navigasi (`navbar_links`) tetap berada di **tengah** dan logo di sebelah kiri sesuai ekspektasi tata letak responsif. Referensi: `src/components/Navbar.tsx`.
 - Perbaikan perilaku navbar: menghilangkan jeda timer 300ms yang membuat navbar berkedip saat digulir, diganti dengan deteksi arah gulir alami (sembunyikan navbar saat menggulir ke bawah, tampilkan saat menggulir ke atas). Menambahkan kunci gulir halaman (`body overflow: hidden`) dan penutupan otomatis saat klik di luar menu mobile. Referensi: `src/components/Navbar.tsx`.
 - Tata letak navbar desktop (1280px & 1440px+): memposisikan menu navigasi (Home sampai Contact) di **tengah** secara absolut (`left: 50%; transform: translateX(-50%)`), menempatkan logo di sisi kiri, serta tombol bahasa (EN) dan tema di bagian **kanan** (`margin-left: auto`), semuanya dalam satu baris horizontal (`white-space: nowrap`). Referensi: `src/styles/global.css`.
 

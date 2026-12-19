@@ -236,6 +236,14 @@ export default function Navbar({ lang: initialLang = 'en' }: NavbarProps) {
 					Lana Jauhar
 				</a>
 
+				<ul className="navbar__links">
+					{navLinks.map((item) => (
+						<li key={item.href}>
+							<a href={item.href}>{lang === 'id' ? item.labelId : item.label}</a>
+						</li>
+					))}
+				</ul>
+
 				<div className="navbar__right">
 					<div className="lang-select-container" ref={langMenuRef}>
 						<button
@@ -290,14 +298,6 @@ export default function Navbar({ lang: initialLang = 'en' }: NavbarProps) {
 						)}
 					</div>
 				</div>
-
-				<ul className="navbar__links">
-					{navLinks.map((item) => (
-						<li key={item.href}>
-							<a href={item.href}>{lang === 'id' ? item.labelId : item.label}</a>
-						</li>
-					))}
-				</ul>
 
 				<button
 					className={`navbar__hamburger ${isOpen ? 'active' : ''}`}
