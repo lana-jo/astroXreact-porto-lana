@@ -14,8 +14,8 @@ export const projects: Project[] = [
 	{
 		title: 'Mandarin Learning App (我想学会中文)',
 		titleId: 'Aplikasi Belajar Mandarin (我想学会中文)',
-		detail: 'Offline Mandarin Learning mobile application following HSK 1-6 vocabulary (HSK 1 to 6), featuring flashcards, character writing practice, reading sentences, speaking practice, progress tracking, and 15 Material Design 3 screens.',
-		detailId: 'Aplikasi mobile belajar bahasa Mandarin offline berdasarkan kosakata HSK 1-6, dilengkapi kartu kata, latihan menulis karakter, latihan membaca kalimat, latihan berbicara, pelacakan progres, dan 15 layar Material Design 3.',
+		detail: 'Offline Mandarin Learning mobile application following HSK 1-9 vocabulary (HSK 1 to 9), featuring flashcards, character writing practice, reading sentences, speaking practice, progress tracking, and 15 Material Design 3 screens.',
+		detailId: 'Aplikasi mobile belajar bahasa Mandarin offline berdasarkan kosakata HSK 1-9, dilengkapi kartu kata, latihan menulis karakter, latihan membaca kalimat, latihan berbicara, pelacakan progres, dan 15 layar Material Design 3.',
 		stack: 'Kotlin, Jetpack Compose, Material Design 3, Room Database, Supabase, MVVM',
 		github: 'https://github.com/lana-jo/woxiangxuezhongwen',
 		apk: 'https://rsvsqxjzakbfaqajtiid.supabase.co/storage/v1/object/public/releases/woxiangxuezhongwen.apk',

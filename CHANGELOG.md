@@ -7,7 +7,7 @@ Format per entri: tanggal, kategori (Added/Changed/Fixed/Removed/Security/Deprec
 
 ### Added
 - Menambahkan aset tangkapan layar/mockup 15 layar antarmuka `woxiangxuezhongwen.png` untuk proyek aplikasi mobile `Mandarin Learning App (我想学会中文)` di portofolio. Referensi: `src/data/projects.ts`, `src/assets/porto/woxiangxuezhongwen.png`.
-- Menambahkan proyek aplikasi mobile `Mandarin Learning App (我想学会中文)` ke portofolio. Aplikasi offline berbasis Android (Kotlin, Jetpack Compose, Material Design 3) dengan kosakata HSK 1-6, kartu kata, latihan menulis karakter, membaca kalimat, berbicara, dan 15 layar antarmuka. Menyediakan tautan repositori GitHub dan unduhan langsung APK (`https://rsvsqxjzakbfaqajtiid.supabase.co/storage/v1/object/public/releases/woxiangxuezhongwen.apk`). Referensi: `src/data/projects.ts`, `src/components/Projects.astro`, `src/data/types.ts`.
+- Menambahkan proyek aplikasi mobile `Mandarin Learning App (我想学会中文)` ke portofolio. Aplikasi offline berbasis Android (Kotlin, Jetpack Compose, Material Design 3) dengan kosakata HSK 1-9, kartu kata, latihan menulis karakter, membaca kalimat, berbicara, dan 15 layar antarmuka. Menyediakan tautan repositori GitHub dan unduhan langsung APK (`https://rsvsqxjzakbfaqajtiid.supabase.co/storage/v1/object/public/releases/woxiangxuezhongwen.apk`). Referensi: `src/data/projects.ts`, `src/components/Projects.astro`, `src/data/types.ts`.
 
 ### Fixed
 - Memperbaiki urutan render elemen DOM pada navbar desktop (1440px ke atas) sehingga tombol pemilihan bahasa (EN/ID) dan tema (terang/gelap/sistem) berpindah ke **sebelah kanan**, sementara daftar tautan navigasi (`navbar_links`) tetap berada di **tengah** dan logo di sebelah kiri sesuai ekspektasi tata letak responsif. Referensi: `src/components/Navbar.tsx`.

@@ -5,7 +5,7 @@ Pengunjung portofolio dan klien memerlukan platform yang jelas dan komprehensif 
 
 ## 2. Tujuan (Goals)
 - Menyajikan daftar proyek portofolio yang terstruktur secara profesional dengan dukungan dwibahasa (Bahasa Inggris & Bahasa Indonesia).
-- Menambahkan proyek mobile **我想学会中文** dengan detail fitur HSK 1-6 dan tautan APK resmi.
+- Menambahkan proyek mobile **我想学会中文** dengan detail fitur HSK 1-9 dan tautan APK resmi.
 - Memenuhi standar production-ready dokumentasi (R92, R97).
 
 ## 3. Scope
